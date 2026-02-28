@@ -1,0 +1,5 @@
+{
+  "name": "串联电路互动实验室",
+  "description": "一个互动的初中物理串联电路演示工具，支持实时调节电压、电阻，观察电流变化与灯泡亮度。",
+  "requestFramePermissions": []
+}
